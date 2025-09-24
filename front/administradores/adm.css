@@ -1,0 +1,129 @@
+:root {
+  --cor-pretoTextos: #141216;
+  --cor-cinzaPrimario: #cfd5dd;
+  --cor-cinzaSecundario: #c3cbd5;
+  --cor-laranjaDetalhes: #f3621f;
+  --cor-branco: #fff;
+  --cor-sombra: rgba(0, 0, 0, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #e8eaef 0%, #f7f7fa 100%);
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: var(--cor-pretoTextos);
+  min-height: 100vh;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--cor-cinzaSecundario);
+  height: 70px;
+  box-shadow: 0 2px 8px var(--cor-sombra);
+  position: relative;
+  padding: 0 16px;
+}
+
+header h1 {
+  color: var(--cor-laranjaDetalhes);
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ===== CONTAINER GERAL ===== */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+  width: 100%;
+  padding: 0 12px;
+  gap: 24px;
+}
+
+/* ===== CARD ===== */
+.Card {
+  background: var(--cor-branco);
+  box-shadow: 0 8px 32px var(--cor-sombra);
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  margin-top: 32px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== BOTÃO DE REMOVER CONTA ===== */
+.removeAcount {
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  right: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+/* Tablets e telas pequenas */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+    letter-spacing: 1.5px;
+  }
+
+  .Card {
+    width: 100%;
+    padding: 22px;
+    font-size: 1rem;
+    margin-top: 24px;
+  }
+}
+
+/* Smartphones */
+@media (max-width: 480px) {
+  header {
+    height: 56px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+
+  .container {
+    margin-top: 20px;
+    gap: 12px;
+    padding: 0 8px;
+  }
+
+  .Card {
+    width: 100%;
+    padding: 16px;
+    font-size: 0.95rem;
+    margin-top: 16px;
+  }
+}

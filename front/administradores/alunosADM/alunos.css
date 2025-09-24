@@ -1,0 +1,240 @@
+:root {
+    --cor-pretoTextos: #141216;
+    --cor-cinzaPrimario: #cfd5dd;
+    --cor-cinzaSecundario: #c3cbd5;
+    --cor-laranjaDetalhes: #f3621f;
+    --cor-branco: #fff;
+    --cor-sombra: rgba(0, 0, 0, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #e8eaef 0%, #f7f7fa 100%);
+    min-height: 100vh;
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: var(--cor-pretoTextos);
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-cinzaSecundario);
+    height: 70px;
+    box-shadow: 0 4px 10px var(--cor-sombra);
+    position: relative;
+    padding: 0 16px;
+}
+
+header h1 {
+    color: var(--cor-laranjaDetalhes);
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* ===== TEXTOS ===== */
+h2 {
+    color: var(--cor-laranjaDetalhes);
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    padding: 0 16px;
+    width: 100%;
+    gap: 24px;
+}
+
+.modal {
+    background: var(--cor-branco);
+    padding: 32px 24px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 32px var(--cor-sombra);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modal:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+.formProfessor {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 10px 0 8px;
+    color: var(--cor-pretoTextos);
+}
+
+.input-line {
+    width: 100%;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 18px;
+    transition: border-color 0.2s;
+}
+
+.input-line:focus-within {
+    border-color: var(--cor-laranjaDetalhes);
+}
+
+input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 8px 0;
+    background: transparent;
+    font-size: 16px;
+    color: var(--cor-pretoTextos);
+    transition: color 0.2s;
+}
+
+input:focus {
+    color: var(--cor-laranjaDetalhes);
+}
+
+.cadastrarAluno {
+    background: linear-gradient(90deg, #f3621f 70%, #ff8c42 100%);
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 24px;
+    border-radius: 24px;
+    box-shadow: 0 2px 8px var(--cor-sombra);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cadastrarProfessor:hover {
+    background: linear-gradient(90deg, #ff8c42 70%, #f3621f 100%);
+    box-shadow: 0 4px 16px rgba(243, 98, 31, 0.18);
+}
+
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 18px;
+}
+
+.checkbox-group label {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--cor-pretoTextos);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    accent-color: var(--cor-laranjaDetalhes);
+    transform: scale(1.2);
+}
+
+
+.aluno {
+    background: #f7f7fa;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 18px 20px 12px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px var(--cor-sombra);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    position: relative;
+    text-align: left;
+    width: 100%;
+}
+
+.aluno:hover {
+    box-shadow: 0 4px 16px rgba(243, 98, 31, 0.13);
+}
+
+.aluno p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.aluno strong {
+    color: var(--cor-laranjaDetalhes);
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .modal {
+        max-width: 95%;
+        padding: 24px 16px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 480px) {
+    header {
+        height: 56px;
+    }
+
+    header h1 {
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+    }
+
+    .container {
+        margin-top: 20px;
+        gap: 12px;
+    }
+
+    .modal {
+        padding: 16px 12px;
+    }
+
+    .checkbox-group {
+        gap: 20px;
+    }
+
+    .cadastrarProfessor {
+        font-size: 15px;
+    }
+
+    .aluno p {
+        font-size: 14px;
+    }
+}

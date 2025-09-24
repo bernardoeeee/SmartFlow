@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor</title>
+    <link rel="icon" href="../assets/Logo_Laranja.png">
+    <link rel="stylesheet" href="./prof.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Professor</h1>
+        <button onclick="removeAcount(event)" class="removeAcount"><i class="fa-solid fa-user-minus fa-2x"
+                style="color: var(--cor-laranjaDetalhes);"></i></button>
+    </header>
+
+    <div class="container">
+        <main id="formTurma">
+            <div id="selectContainer">
+                <label for="turmaSelect">Selecione a Turma:</label>
+            </div>
+            <div id="dadosTurma"></div>
+            <div id="lançarNotas"></div>
+
+        </main>
+
+    </div>
+
+    <script src="https://kit.fontawesome.com/a03d84a9ee.js" crossorigin="anonymous"></script>
+    <script src="prof.js"></script>
+</body>
+
+</html>
